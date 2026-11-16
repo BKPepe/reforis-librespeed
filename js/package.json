@@ -13,10 +13,7 @@
         "extends": "eslint-config-reforis"
     },
     "dependencies": {
-        "@fortawesome/free-solid-svg-icons": "^6.7.2",
-        "@fortawesome/react-fontawesome": "^0.2.2",
         "foris": "^6.12.0",
-        "moment": "^2.31.0",
         "react-uid": "^2.4.0"
     },
     "peerDependencies": {
